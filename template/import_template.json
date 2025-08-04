@@ -1,0 +1,22 @@
+{
+  "default_template": {},
+  "custom_templates": {
+    "api_req": {
+      "Address": "{{string:banned_address}}",
+      "Token": 4,
+      "ChainId": 1,
+      "IsBlacklisted": false,
+      "BlockNumber": "{{int:block_number}}",
+      "TransactionHash": "{{string:tx_hash}}",
+      "UnixTimestamp": "{{unixTimestamp:block_time}}"
+    },
+    "minify": {
+      "addr": "{{string:banned_address}}"
+    }
+  },
+  "date_format": "%Y-%m-%d %H:%M:%S.%f UTC",
+  "output_format": {
+    "pretty_print": true,
+    "indent": 2
+  }
+}

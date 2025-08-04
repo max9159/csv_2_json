@@ -67,10 +67,8 @@ ehthumbs.db
 Thumbs.db
 
 # Project specific
-# Generated output files (users will generate their own)
-export_json/
-# Keep the directory structure but ignore contents
-!export_json/.gitkeep
+
+
 
 # Temporary files
 *.tmp

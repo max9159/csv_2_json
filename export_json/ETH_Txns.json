@@ -1,0 +1,20 @@
+[
+  {
+    "Address": "0x408b130d722c730045b4305f369e6ff629b1c8fa",
+    "Token": 4,
+    "ChainId": 1,
+    "IsBlacklisted": false,
+    "BlockNumber": 22882853,
+    "TransactionHash": "0x522023898FEF21CCD0568D02B1EA21477E0D6A879BFCBB11530678B20F960550",
+    "UnixTimestamp": 1752050099
+  },
+  {
+    "Address": "0x5b49e41bbbbed24ef90d54f0abd59e14722021db",
+    "Token": 4,
+    "ChainId": 1,
+    "IsBlacklisted": false,
+    "BlockNumber": 22882848,
+    "TransactionHash": "0xE09B7B96680A4C4913065B198BA58A9F93293119FD65C81ABD564895DD63CF53",
+    "UnixTimestamp": 1752050039
+  }
+]
