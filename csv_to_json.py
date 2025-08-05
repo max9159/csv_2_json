@@ -178,8 +178,11 @@ class CSVToJSONConverter:
                     csvfile.seek(0)
                     if sample:
                         sniffer = csv.Sniffer()
-                        delimiter = sniffer.sniff(sample).delimiter
-                except:
+                        detected_delimiter = sniffer.sniff(sample).delimiter
+                        # Only use detected delimiter if it makes sense
+                        if detected_delimiter in [',', ';', '\t', '|']:
+                            delimiter = detected_delimiter
+                except Exception as e:
                     # Fallback to comma if auto-detection fails
                     delimiter = ','
                 
@@ -187,6 +190,7 @@ class CSVToJSONConverter:
                 
                 for row_num, row in enumerate(reader, start=2):  # Start at 2 because header is line 1
                     try:
+                        
                         if use_template:
                             json_object = self._apply_template(template, row)
                         else:
